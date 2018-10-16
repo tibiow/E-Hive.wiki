@@ -4,7 +4,6 @@ Il est possible d'avoir des informations à l'aide de nombreux capteurs. Les inf
 * L'humidité interne de la ruche
 * Le poids totale de la ruche
 * La luminosité extérieure
-* Le nombre d'abeille rentrantes et sortantes (implémentation facultative)
 
  E-Hive est bien entendu conçu à l’intention des apiculteurs soucieux de leur essaim et qui aimerait avoir des données au fur et à mesure du temps. Ces informations sont couplés à la météo en ligne pour voir les répercutions du temps sur la productivité et la santé de la ruche.
 
