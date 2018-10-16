@@ -1,5 +1,7 @@
 # Plateforme matérielle
-* Platforme Rasperry
+* Platforme Rasperry Pi
+  * 2 bus I2C
+  * overlay bus 1-wire
 * GrovePi ? (essaijons de nous en passer…)
 
 # Capteurs
@@ -9,7 +11,7 @@
   * 1 unique adresse, 1 seul capteur par bus I2C
 * 4x Luminosité: nord/sud/est/ouest
   * BH1750 https://www.npmjs.com/package/bh1750
-  * seulement 2 adresses possibles, impossible de connecteur 4 capteurs sur le même bus I2C
+  * seulement 2 adresses possibles, 2 capteurs par bus I2C
 * 4x Poids: 4 angles
    * HX711: https://www.npmjs.com/package/hx711
 * Pluviomètre
