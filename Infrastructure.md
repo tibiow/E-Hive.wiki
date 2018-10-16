@@ -7,7 +7,9 @@
 * 2x Humidité: intérieure/extérieure
   * SHT20 I2C Temperature & Humidity Sensor 
 * 4x Luminosité: nord/sud/est/ouest
-* 4x Poids: 4 angles  HX711
+  * BH1750
+* 4x Poids: 4 angles
+   * HX711 https://www.npmjs.com/package/hx711
 * Pluviomètre
 * GPS
 
