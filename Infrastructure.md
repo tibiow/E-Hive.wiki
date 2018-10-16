@@ -7,6 +7,7 @@
 * 4x Luminosité: nord/sud/est/ouest
 * 2x Humidité: intérieure/extérieure
 * 4x Poids: 4 angles
+* Pluviomètre
 
 # Actionneurs
 * Fermeture de la ruche
