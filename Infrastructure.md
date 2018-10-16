@@ -11,6 +11,7 @@
 * 4x Poids: 4 angles
    * HX711: https://www.npmjs.com/package/hx711
 * Pluviomètre
+   * pas de solution clé en main
 * GPS
 
 # Actionneurs
