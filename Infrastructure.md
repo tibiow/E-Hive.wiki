@@ -3,6 +3,7 @@
   * 2 bus I2C
   * overlay bus 1-wire
 * GrovePi ? (essaijons de nous en passer…)
+* Caméra IP
 
 # Capteurs
 * 2x Température: intérieure/extérieure 
@@ -26,8 +27,10 @@
 * WiFi?
   * API REST
   * Point d'accès WiFi nécessaire
+  * portée relativement faible
 * * LoRa?
-  * longue portée
+  * portée plus longue
   * basse consommation
   * nécessité d'une passerelle pour exposer une API/communiquer avec un service
+  * que faire de la caméra IP?
 * API REST
