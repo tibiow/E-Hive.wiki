@@ -1,1 +1,4 @@
-# Objets et services externes
+# Services externes
+
+* PolyMétéo
+* ThingSpeak
