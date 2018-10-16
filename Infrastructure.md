@@ -13,6 +13,7 @@
 * Pluviomètre
    * pas de solution clé en main
 * GPS
+   * gy-neo6mv2
 
 # Actionneurs
 * Fermeture de la ruche
