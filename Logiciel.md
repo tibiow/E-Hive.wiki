@@ -7,4 +7,4 @@
 * Node-RED?
 * MongoDB
 * APIculture REST
-* Grafana pour les courbes
+* Grafana pour les courbes/alertes
