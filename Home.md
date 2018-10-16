@@ -5,10 +5,13 @@ E-Hive c’est la solution connecté permettant de récupérer des informations 
 
 ![Croquis](https://raw.githubusercontent.com/tibiow/E-Hive/wiki/doc/drawing.svg?sanitize=true)
 
+
+## Contributeurs
 Thibaut GONNIN 		SI5		thibaut.gonnin@gmail.com
 
 Pierre-Emmanuel NOVAC	SI5		pierre-emmanuel.novac@etu.unice.fr
 
+## En savoir plus…
 
 * [Description des services ambiants à l'usager](Services)
 * [Description de l'objet](Objet)
