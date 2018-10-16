@@ -20,5 +20,5 @@ E-Hive la ruche connecté reprend le principe de base d’une ruche mais permet 
 * [Liste du matériel](Matériel)
 * [Description logiciel embarqué](Logiciel)
 * [Description du middleware et du protocole de recherche et découverte et gestion de la disponibilité](Middleware)
-* [Description des autres devices et services numériques](Objets et services externes)
+* [Description des autres devices et services numériques](Objets-et-services-externes)
 * [Description de la logique de composition entre APIs](Composition)
