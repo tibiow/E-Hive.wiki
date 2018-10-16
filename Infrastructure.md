@@ -5,11 +5,11 @@
 # Capteurs
 * 2x Température: intérieure/extérieure 
 * 2x Humidité: intérieure/extérieure
-  * SHT20 I2C Temperature & Humidity Sensor 
+  * SHT20 I2C Temperature & Humidity Sensor: Linux driver sht21
 * 4x Luminosité: nord/sud/est/ouest
   * BH1750
 * 4x Poids: 4 angles
-   * HX711 https://www.npmjs.com/package/hx711
+   * HX711: https://www.npmjs.com/package/hx711
 * Pluviomètre
 * GPS
 
