@@ -1,1 +1,1 @@
-# Services
+E-Hive la ruche connecté reprend le principe de base d’une ruche mais permet un monitoring de cette dernière via différents capteurs disposé en son sein. Les principales informations récoltés sont notamment son poids et le nombre d’abeille à l’intérieur de la ruche. E-Hive est bien entendu conçu à l’intention des apiculteurs soucieux de leur essaim et qui aimerait avoir des données au fur et à mesure du temps. Ces informations sont couplés à la météo en ligne pour voir les répercutions du temps sur la productivité et la santé de la ruche.
