@@ -7,9 +7,9 @@ E-Hive c’est la solution connecté permettant de récupérer des informations 
 
 
 ## Contributeurs
-Thibaut GONNIN 		SI5		thibaut.gonnin@gmail.com
 
-Pierre-Emmanuel NOVAC	SI5		pierre-emmanuel.novac@etu.unice.fr
+| Thibaut Gonnin        | SI5 | thibaut.gonnin@gmail.com |
+| Pierre-Emmanuel Novac | SI5 | pierre-emmanuel.novac@etu.unice.fr |
 
 ## En savoir plus…
 
