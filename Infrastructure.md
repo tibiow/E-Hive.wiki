@@ -6,7 +6,7 @@
 * 2x Température: intérieure/extérieure 
 * 4x Luminosité: nord/sud/est/ouest
 * 2x Humidité: intérieure/extérieure
-* 4x Poids: 4 angles
+* 4x Poids: 4 angles  HX711
 * Pluviomètre
 * GPS
 
