@@ -1,1 +1,7 @@
 # Logiciel
+
+### Raspberri Pi:
+* Raspbian lite
+* Docker
+* NodeJS/ExpressJS
+* MongoDB
