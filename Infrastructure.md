@@ -34,3 +34,7 @@
   * nécessité d'une passerelle pour exposer une API/communiquer avec un service
   * que faire de la caméra IP?
 * API REST
+
+
+
+Faire un diagramme fritzing
