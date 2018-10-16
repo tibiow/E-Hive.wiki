@@ -4,8 +4,9 @@
 
 # Capteurs
 * 2x Température: intérieure/extérieure 
-* 4x Luminosité: nord/sud/est/ouest
 * 2x Humidité: intérieure/extérieure
+  * SHT20 I2C Temperature & Humidity Sensor 
+* 4x Luminosité: nord/sud/est/ouest
 * 4x Poids: 4 angles  HX711
 * Pluviomètre
 * GPS
