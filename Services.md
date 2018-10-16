@@ -13,3 +13,4 @@ Il est possible d'avoir des informations à l'aide de nombreux capteurs. Les inf
 * Estimation de la santé de la ruche (poids…)
 * Système d'alerte (par mail par exemple) lors du dépassement de seuil de valeur des capteurs
 * Vidéosurveillance à l'aide d'une caméra IP
+* notification de besoin de récolte en fonction de la position GPS de la ruche et de la flore environnante.
