@@ -1,9 +1,9 @@
 E-Hive la ruche connecté reprend le principe de base d’une ruche mais permet un monitoring de cette dernière via différents capteurs disposé en son sein. 
 Il est possible d'avoir des informations à l'aide de nombreux capteurs. Les informations intéressantes pour comprendre l'évolution de la ruche peuvent être:
--la température interne de la ruche
--l'humidité interne de la ruche
--le poids totale de la ruche
--la luminosité extérieure
--le nombre d'abeille rentrantes et sortantes. 
+* La température interne de la ruche
+* L'humidité interne de la ruche
+* Le poids totale de la ruche
+* La luminosité extérieure
+* Le nombre d'abeille rentrantes et sortantes. 
 
  E-Hive est bien entendu conçu à l’intention des apiculteurs soucieux de leur essaim et qui aimerait avoir des données au fur et à mesure du temps. Ces informations sont couplés à la météo en ligne pour voir les répercutions du temps sur la productivité et la santé de la ruche.
