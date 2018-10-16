@@ -8,6 +8,7 @@
 * 2x Humidité: intérieure/extérieure
 * 4x Poids: 4 angles
 * Pluviomètre
+* GPS
 
 # Actionneurs
 * Fermeture de la ruche
