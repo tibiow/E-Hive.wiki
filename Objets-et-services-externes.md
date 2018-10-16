@@ -2,3 +2,4 @@
 
 * PolyMétéo
 * ThingSpeak
+* Géolocalisation
