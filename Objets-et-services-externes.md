@@ -3,3 +3,4 @@
 * PolyMétéo
 * ThingSpeak
 * Géolocalisation
+* Google Calendar
