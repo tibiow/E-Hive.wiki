@@ -32,3 +32,5 @@ luminosité : https://www.gotronic.fr/art-capteur-de-lumiere-sen0097-19372.htm
 température + humidité : https://www.gotronic.fr/art-sonde-d-humidite-et-de-temperature-sen0227-27842.htm
 
 boitier étanche: https://www.lextronic.fr/boitiers-etanches/2071-coffret-etanche-160-x-80-x-55mm.html
+
+Boite gaine thermo: https://www.lextronic.fr/accessoires-soudage/13843-boites-de-170-gaines-thermo-noires.html
