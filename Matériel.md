@@ -21,3 +21,5 @@
 
 
 https://www.lextronic.fr/barrettes-malesfemelles/392-connecteur-femelle-2x20-double-pour-ci.html
+
+luminosité : https://www.gotronic.fr/art-capteur-de-lumiere-sen0097-19372.htm
