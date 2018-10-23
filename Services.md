@@ -10,12 +10,11 @@ Il est possible d'avoir des informations à l'aide de nombreux capteurs. Les inf
 # Fonctionnalités
 * Dashboard regroupant l'évolution de l'environnement et de la ruche grace aux informations des capteurs
 * Estimation de la santé de la ruche (poids…)
-* Système d'alerte (par mail par exemple) lors du dépassement de seuil de valeur des capteurs
+* Système d'alerte (par mail par exemple) lors du dépassement de seuil de l'indice de santé
 * Vidéosurveillance à l'aide d'une caméra IP
-* Remplissage d'un agenda pour les dernières consultations et un rappel de consultation de l'état de la ruche
 * notification de besoin de récolte en fonction de la position GPS de la ruche et de la flore environnante.
 * Corrélation
 * Modélisation
-* Cohérance avec le modèle
+* Cohérence avec le modèle
 * Alertes mail
 * Actionneur (allumer caméra/éclairage)
