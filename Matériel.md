@@ -3,12 +3,12 @@
 | Qt | Nature                                            | Coût unitaire | Coût total | Déjà acquis |
 | -- | ------------------------------------------------- | ------------- | ---------- | ----------- |
 |  1 | Raspberry Pi 3                                    |             0 |          0 |           1 |
-|  1 | Batterie                                          |             0 |          0 |           0 |
+|  1 | Batterie (nature?)                                |             ? |          ? |           0 |
 |  1 | Boitier étanche                                   |             0 |          0 |           0 |
 |  2 | Capteur température/humidité SHT20 étanche        |             0 |          0 |           0 |
 |  4 | Capteur luminosité BH1750                         |             0 |          0 |           1 |
 |  4 | ADC mesure poids HX711                            |             0 |          0 |           4 |
-|  4 | Capteur poids (nature?)                           |             0 |          0 |           4 |
+|  4 | Capteur poids (nature?)                           |             ? |          ? |           4 |
 |  1 | Caméra Foscam FI9800P                             |             0 |          0 |           1 |
 |  1 | Plaque prototypage perforée                       |             0 |          0 |           1 |
 | 10 | Connecteurs étanches 4 contacts                   |             0 |          0 |           0 |
