@@ -17,5 +17,5 @@ Il est possible d'avoir des informations à l'aide de nombreux capteurs. Les inf
 * Corrélation
 * Modélisation
 * Cohérance avec le modèle
-* Alertes
+* Alertes mail
 * Actionneur (allumer caméra/éclairage)
