@@ -34,3 +34,5 @@ température + humidité : https://www.gotronic.fr/art-sonde-d-humidite-et-de-te
 boitier étanche: https://www.lextronic.fr/boitiers-etanches/2071-coffret-etanche-160-x-80-x-55mm.html
 
 Boite gaine thermo: https://www.lextronic.fr/accessoires-soudage/13843-boites-de-170-gaines-thermo-noires.html
+
+cable: https://www.lextronic.fr/cable-blinde-multipaires/1983-cables-special-alarme-2-paires.html
