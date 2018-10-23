@@ -17,3 +17,7 @@
 |    |                                                   |                   |                |             |
 | 40 | Total                                             |                 0 |              0 |          12 |
 | 40 | Total - déjà acquis                               |                 0 |              0 |          12 |
+
+
+
+https://www.lextronic.fr/barrettes-malesfemelles/392-connecteur-femelle-2x20-double-pour-ci.html
