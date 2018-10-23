@@ -20,7 +20,10 @@
 
 
 
-https://www.lextronic.fr/barrettes-malesfemelles/392-connecteur-femelle-2x20-double-pour-ci.html
+connecteur raspberry: https://www.lextronic.fr/barrettes-malesfemelles/392-connecteur-femelle-2x20-double-pour-ci.html
+
+connecteur capteurs: https://www.lextronic.fr/cordons-multi-contacts/1381-connecteur-femelle-avec-cable-4-contacts.html
+https://www.lextronic.fr/connecteurs-speciaux-pour-circuits-imprimes/2218-connecteur-male-coude-4-contacts-pour-ci.html
 
 luminosité : https://www.gotronic.fr/art-capteur-de-lumiere-sen0097-19372.htm
 
