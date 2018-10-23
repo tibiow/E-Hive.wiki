@@ -3,6 +3,7 @@
 | Qt | Nature                                            | Coût unitaire | Coût total | Déjà acquis |
 | -- | ------------------------------------------------- | ------------- | ---------- | ----------- |
 |  1 | Raspberry Pi 3                                    |             0 |          0 |           1 |
+|  1 | Carte micro SD 8Go                                |             0 |          0 |           1 |
 |  1 | Batterie (nature?)                                |             ? |          ? |           0 |
 |  1 | Boitier étanche                                   |             0 |          0 |           0 |
 |  2 | Capteur température/humidité SHT20 étanche        |             0 |          0 |           0 |
