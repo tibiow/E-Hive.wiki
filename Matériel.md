@@ -14,6 +14,7 @@
 | 10 | Connecteurs étanches 4 contacts                   |              3,50 |          35,00 |           0 |
 |  1 | Connecteurs femelle 40 contacts Raspberry Pi      |              4,00 |           4,00 |           0 |
 | 10 | Mètre de cable (extérieur) 4 conducteurs          |                 0 |              0 |           0 |
+|  1 | Boite de gaine thermorétractable                  |                 0 |              0 |           0 |
 |    |                                                   |                   |                |             |
 | 40 | Total                                             |                 0 |              0 |          12 |
 | 40 | Total - déjà acquis                               |                 0 |              0 |          12 |
