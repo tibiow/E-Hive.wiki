@@ -7,6 +7,14 @@ Il est possible d'avoir des informations à l'aide de nombreux capteurs. Les inf
 
  E-Hive est bien entendu conçu à l’intention des apiculteurs soucieux de leur essaim et qui aimerait avoir des données au fur et à mesure du temps. Ces informations sont couplés à la météo en ligne pour voir les répercussions du temps sur la productivité et la santé de la ruche.
 
+#Persona
+
+-William est un apiculteur qui aime prendre soin de ses abeilles. Vu qu'il passe du temps sur ses ruches, il voudrait mieux les connaitre et comprendre leurs fonctionnements. Entre la pollution, les parasites et les nuisibles, la ruche est soumis a beaucoup de pression et William veut savoir quand sa ruche est en danger. 
+
+#Scénario
+
+
+
 # Fonctionnalités
 * Dashboard regroupant l'évolution de l'environnement et de la ruche grace aux informations des capteurs
 * Estimation de la santé de la ruche (poids…)
