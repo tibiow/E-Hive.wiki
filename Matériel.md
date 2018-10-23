@@ -1,23 +1,24 @@
 # Matériel
 
-| Qt | Nature                                            | Coût unitaire TTC | Coût total TTC | Déjà acquis |
-| -- | ------------------------------------------------- | ----------------- | -------------- | ----------- |
-|  1 | Raspberry Pi 3                                    |             40,00 |          40,00 |           1 |
-|  1 | Carte micro SD 8Go                                |              6,00 |           6,00 |           1 |
-|  1 | Batterie (nature?)                                |                 ? |              ? |           0 |
-|  1 | Boitier étanche                                   |                 ? |              ? |           0 |
-|  2 | Capteur température/humidité SHT20 étanche        |             24,50 |          49,00 |           0 |
-|  4 | Capteur luminosité BH1750                         |              4,00 |          16,00 |           1 |
-|  4 | ADC mesure poids HX711 + capteur poids            |             11,00 |          44,00 |           4 |
-|  1 | Caméra Foscam FI9800P                             |             70,00 |          70,00 |           1 |
-|  1 | Plaque prototypage perforée                       |             10,00 |          10,00 |           1 |
-| 10 | Connecteurs étanches 4 contacts                   |              3,50 |          35,00 |           0 |
-|  1 | Connecteurs femelle 40 contacts Raspberry Pi      |              4,00 |           4,00 |           0 |
-| 10 | Mètre de cable (extérieur) 4 conducteurs          |                 0 |              0 |           0 |
-|  1 | Boite de gaine thermorétractable                  |                 0 |              0 |           0 |
-|    |                                                   |                   |                |             |
-| 40 | Total                                             |                 0 |              0 |          12 |
-| 40 | Total - déjà acquis                               |                 0 |              0 |          12 |
+| Qt | Nature                                            | Coût unitaire TTC | Coût total TTC | Déjà acquis | Coût Total TTC - déjà acquis |
+| -- | ------------------------------------------------- | ----------------- | -------------- | ----------- | ---------------------------- |
+|  1 | Raspberry Pi 3                                    |             42,70 |          42,70 |           1 |                            0 |
+|  1 | Carte micro SD 8Go                                |              6,00 |           6,00 |           1 |                            0 |
+|  1 | Batterie (nature?)                                |                 ? |              ? |           ? |                            ? |
+|  1 | Boitier étanche                                   |             10,68 |          10,68 |           0 |                        10,68 |
+|  2 | Capteur température/humidité SHT20 étanche        |             23,90 |          47,80 |           0 |                        47,80 |
+|  4 | Capteur luminosité BH1750                         |             16,35 |          65,40 |           1 |                        49,05 |
+|  4 | ADC mesure poids HX711 + capteur poids            |             11,00 |          44,00 |           4 |                            0 |
+|  1 | Caméra Foscam FI9800P                             |             70,00 |          70,00 |           1 |                            0 |
+|  1 | Plaque prototypage perforée                       |             10,00 |          10,00 |           1 |                            0 |
+| 10 | Connecteur males 4 contacts                       |              0,16 |           1,60 |           0 |                         1,60 |
+| 10 | Connecteur femelle 4 contacts                     |              0,95 |           9,50 |           0 |                         9,50 |
+|  1 | Connecteur femelle 40 contacts Raspberry Pi       |              1,15 |           1,15 |           0 |                         1,15 |
+| 10 | Mètre de cable (extérieur) 4 conducteurs          |              1,00 |          10,00 |           0 |                        10,00 |
+|  1 | Boite de gaine thermorétractable                  |              7,90 |           7,90 |           0 |                         7,90 |
+|    |                                                   |                   |                |             |                              |
+| 40 | Total                                             |                   |         326,73 |          12 |                       137,68 |
+
 
 
 
