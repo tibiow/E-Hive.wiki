@@ -4,3 +4,4 @@
 * ThingSpeak
 * Géolocalisation
 * Google Calendar
+* Notification par mail
