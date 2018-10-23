@@ -1,6 +1,6 @@
 # Services externes
 
-* PolyMétéo
+* PolyMétéo — OpenWeatherMap
 * ThingSpeak
 * Géolocalisation
 * Google Calendar
