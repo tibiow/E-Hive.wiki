@@ -9,7 +9,7 @@ Il est possible d'avoir des informations à l'aide de nombreux capteurs. Les inf
 
 # Persona
 
--William est un apiculteur qui aime prendre soin de ses abeilles. Vu qu'il passe du temps sur ses ruches, il voudrait mieux les connaitre et comprendre leurs fonctionnements. Entre la pollution, les parasites et les nuisibles, la ruche est soumis a beaucoup de pression et William veut savoir quand sa ruche est en danger. 
+William est un apiculteur qui aime prendre soin de ses abeilles. Vu qu'il passe du temps sur ses ruches, il voudrait mieux les connaitre et comprendre leurs fonctionnements. Entre la pollution, les parasites et les nuisibles, la ruche est soumis a beaucoup de pression et William veut savoir quand sa ruche est en danger. 
 
 # Scénario
 
