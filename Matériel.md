@@ -19,7 +19,7 @@
 |    |                                                   |                   |                |             |                              |
 | 40 | Total                                             |                   |         326,73 |          12 |                       137,68 |
 
-
+total à corriger…
 
 
 connecteur raspberry: https://www.lextronic.fr/barrettes-malesfemelles/392-connecteur-femelle-2x20-double-pour-ci.html
