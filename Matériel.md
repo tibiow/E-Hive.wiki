@@ -11,8 +11,8 @@
 |  4 | ADC mesure poids HX711 + capteur poids            |             11,00 |          44,00 |           4 |                            0 |
 |  1 | Caméra Foscam FI9800P                             |             70,00 |          70,00 |           1 |                            0 |
 |  1 | Plaque prototypage perforée                       |             10,00 |          10,00 |           1 |                            0 |
-| 10 | Connecteur males 4 contacts                       |              0,16 |           1,60 |           0 |                         1,60 |
-| 10 | Connecteur femelle 4 contacts                     |              0,95 |           9,50 |           0 |                         9,50 |
+|  1 | Lot de 5 connecteur+cable males 4 contacts                       |              4,10 |           4,10 |           0 |                         4,10 |
+| 10 | Connecteur femelle 4 contacts                     |              0,15 |           1,50 |           0 |                         1,50 |
 |  1 | Connecteur femelle 40 contacts Raspberry Pi       |              1,15 |           1,15 |           0 |                         1,15 |
 | 10 | Mètre de cable (extérieur) 4 conducteurs          |              1,00 |          10,00 |           0 |                        10,00 |
 |  1 | Boite de gaine thermorétractable                  |              7,90 |           7,90 |           0 |                         7,90 |
@@ -24,9 +24,9 @@
 
 connecteur raspberry: https://www.lextronic.fr/barrettes-malesfemelles/392-connecteur-femelle-2x20-double-pour-ci.html
 
-connecteur capteurs: https://www.lextronic.fr/cordons-multi-contacts/1381-connecteur-femelle-avec-cable-4-contacts.html
+connecteur capteurs: https://www.gotronic.fr/art-connecteur-grove-coude-20572.htm
 
-https://www.lextronic.fr/connecteurs-speciaux-pour-circuits-imprimes/2218-connecteur-male-coude-4-contacts-pour-ci.html
+https://www.gotronic.fr/art-lot-de-5-cables-grove-50-cm-22297.htm
 
 luminosité : https://www.gotronic.fr/art-capteur-de-lumiere-sen0097-19372.htm
 
