@@ -1,13 +1,16 @@
 # Matériel
 
-1 Raspberry Pi 3 (WiFi)
-1 batterie
-1 boitier étanche
-2 SHT20 étanche
-4 BH1750
-4 HX711
-1 caméra Foscam FI9800P
-1 plaque de prototypage perforée
-10 connecteurs étanches 4 contacts
-1 header femelle 40 contacts Raspberry Pi
-10m cable (extérieur) 4 conducteurs
+| Qt | Nature                                            | Coût unitaire | Coût total | Déjà acquis |
+| -- | ------------------------------------------------- | ------------- | ---------- | ----------- |
+|  1 | Raspberry Pi 3                                    |             0 |          0 |           1 |
+|  1 | Batterie                                          |             0 |          0 |           0 |
+|  1 | Boitier étanche                                   |             0 |          0 |           0 |
+|  2 | Capteur température/humidité SHT20 étanche        |             0 |          0 |           0 |
+|  4 | Capteur luminosité BH1750                         |             0 |          0 |           1 |
+|  4 | ADC mesure poids HX711                            |             0 |          0 |           4 |
+|  4 | Capteur poids (nature?)                           |             0 |          0 |           4 |
+|  1 | Caméra Foscam FI9800P                             |             0 |          0 |           1 |
+|  1 | Plaque prototypage perforée                       |             0 |          0 |           1 |
+| 10 | Connecteurs étanches 4 contacts                   |             0 |          0 |           0 |
+|  1 | Connecteurs femelle 40 contacts Raspberry Pi      |             0 |          0 |           0 |
+| 10 | Mètre de cable (extérieur) 4 conducteurs          |             0 |          0 |           0 |
