@@ -32,7 +32,7 @@ luminosité : https://www.gotronic.fr/art-capteur-de-lumiere-sen0097-19372.htm
 
 température + humidité : https://www.gotronic.fr/art-sonde-d-humidite-et-de-temperature-sen0227-27842.htm
 
-boitier étanche: https://www.leroymerlin.fr/v3/p/produits/boite-de-derivation-etanche-en-saillie-debflex-8-entrees-e29160
+boitier étanche: https://www.castorama.fr/boite-de-derivation-carree-legrand-105-x-105-x-55-mm/3245060945190_CAFR.prd
 
 Boite gaine thermo: https://www.lextronic.fr/accessoires-soudage/13843-boites-de-170-gaines-thermo-noires.html
 
