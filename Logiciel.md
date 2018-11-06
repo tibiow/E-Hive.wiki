@@ -4,7 +4,13 @@
 * Raspbian lite
 * Docker
 * NodeJS/ExpressJS
-* Node-RED?
+
+
+
+### Serveur:
+* NodeJS/ExpressJS
+* Docker
+* NGX-admin : création de dashboard personnalisé 
 * MongoDB
-* APIculture REST
-* Grafana pour les courbes/alertes
+* APIculture REST (API que l'on crée)
+
