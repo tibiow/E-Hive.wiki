@@ -6,3 +6,6 @@ La logique est que chaque partie est  la fois client et serveur.
 Tout d'abord, notre serveur E-Hive s'abonne à notre système embarqué raspberry pi. A l'abonnement, la raspberry se rappelle de l'ip du serveur E-Hive et lui envoie des données à intervalles de temps régulier provenant des capteurs de la ruche.
 
 En procédant ainsi on peut s'abonner à plusieurs éléments et pourquoi pas envisager la récolte de données de plusieurs ruches à partir du même serveur.
+
+
+![Croquis](https://raw.githubusercontent.com/tibiow/E-Hive/wiki/doc/Ehive-webhook.png?sanitize=true)
