@@ -20,9 +20,6 @@ William est un apiculteur qui aime prendre soin de ses abeilles. Vu qu'il passe 
 * Estimation de la santé de la ruche (poids…)
 * Système d'alerte (par mail par exemple) lors du dépassement de seuil de l'indice de santé
 * Vidéosurveillance à l'aide d'une caméra IP
-* notification de besoin de récolte en fonction de la position GPS de la ruche et de la flore environnante.
 * Corrélation
 * Modélisation
 * Cohérence avec le modèle
-* Alertes mail
-* Actionneur (allumer caméra/éclairage)
