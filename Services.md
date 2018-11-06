@@ -13,10 +13,11 @@ William est un apiculteur qui aime prendre soin de ses abeilles. Vu qu'il passe 
 
 # Scénario
 
-
+William aimerait prévoir l'évolution de sa ruche dans le temps. Ce n'est pas chose aisé, mais grâce à E-Hive il peut utiliser les relations déduites par le système pour tenter de prédire les différentes étapes de processus de création du miel.
+Dans le cas où William oublie un peu ses ruches, un mail lui ai envoyé lorsque sa ruche va au plus mal. 
 
 # Fonctionnalités
-* Dashboard regroupant l'évolution de l'environnement et de la ruche grace aux informations des capteurs
+* Dashboard regroupant l'évolution de l'environnement et de la ruche grâce aux informations des capteurs
 * Estimation de la santé de la ruche (poids…)
 * Système d'alerte (par mail par exemple) lors du dépassement de seuil de l'indice de santé
 * Vidéosurveillance à l'aide d'une caméra IP
