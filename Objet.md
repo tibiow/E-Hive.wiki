@@ -5,6 +5,22 @@
 Boitier étanche avec la platforme matérielle et les différents 
 Le boitier E-Hive peut s'adapter à n'importe quelle type de ruche et le boitier se greffe directement sur le corps de ruche.
 L'alimentation se fait par batterie et la communication est sans fil via Wi-fi.
-
+:
 
 ![Croquis](https://raw.githubusercontent.com/tibiow/E-Hive/wiki/doc/Ehive-box.png?sanitize=true)
+
+# Connectique
+
+![Carte interface](https://raw.githubusercontent.com/tibiow/E-Hive/wiki/doc/IMG_20190219_142118.jpg
+?sanitize=true)
+
+1. Capteur luminosité 1
+2. Capteur luminosité 2
+3. Capteur température/humidité 1
+4. Capteur poids 1
+5. Capteur poids 2
+6. Capteur poids 3
+7. Capteur poids 4
+8. Capteur température/humidité 2
+9. Capteur luminosité 3
+10. Capteur luminosité 4
