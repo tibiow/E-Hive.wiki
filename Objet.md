@@ -24,7 +24,7 @@ L'alimentation se fait par batterie et la communication est sans fil via Wi-fi.
 8. Capteur température/humidité 2
 9. Capteur luminosité 3
 10. Capteur luminosité 4\
-A. Nappe Raspberry Pi\
+A. Nappe Raspberry Pi (pin 1 en rouge)\
 B. Connecteur vers carte "Rasperry Pi to Arduino": de haut en bas SDA, SCL, 3V3
 
 
@@ -39,7 +39,7 @@ A. Carte LoRa
 ## Carte Raspberry Pi
 ![Carte Raspberry Pi](https://raw.githubusercontent.com/tibiow/E-Hive/wiki/doc/IMG_20190219_142021.jpg?sanitize=true)
 
-A. Nappe vers carte interface
+A. Nappe vers carte interface (pin 1 en rouge)
 
 ## Capteurs
 ![Carte LoRa](https://raw.githubusercontent.com/tibiow/E-Hive/wiki/doc/IMG_20190219_144054_1.jpg?sanitize=true)
