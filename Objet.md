@@ -11,8 +11,7 @@ L'alimentation se fait par batterie et la communication est sans fil via Wi-fi.
 
 # Connectique
 
-![Carte interface](https://raw.githubusercontent.com/tibiow/E-Hive/wiki/doc/IMG_20190219_142118.jpg
-?sanitize=true)
+![Carte interface](https://raw.githubusercontent.com/tibiow/E-Hive/wiki/doc/IMG_20190219_142118.jpg?sanitize=true)
 
 1. Capteur luminosité 1
 2. Capteur luminosité 2
