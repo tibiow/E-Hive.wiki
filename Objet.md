@@ -33,7 +33,7 @@ B. Connecteur vers carte "Rasperry Pi to Arduino": de haut en bas SDA, SCL, 3V3
 
 1. 3V3
 2. SCL
-3. SDA
+3. SDA\
 A. Carte LoRa
 
 ## Carte Raspberry Pi
