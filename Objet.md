@@ -24,4 +24,10 @@ L'alimentation se fait par batterie et la communication est sans fil via Wi-fi.
 9. Capteur luminosité 3
 10. Capteur luminosité 4\
 A. Nappe Raspberry Pi\
-B. Connecteur carte LoRa
+B. Connecteur vers carte LoRa: de haut en bas SDA, SCL, 3V3
+
+![Carte LoRa](https://raw.githubusercontent.com/tibiow/E-Hive/wiki/doc/IMG_20190219_141957.jpg?sanitize=true)
+
+1. 3V3
+2. SCL
+3. SDA
