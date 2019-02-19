@@ -23,3 +23,5 @@ L'alimentation se fait par batterie et la communication est sans fil via Wi-fi.
 8. Capteur température/humidité 2
 9. Capteur luminosité 3
 10. Capteur luminosité 4
+A. Nappe Raspberry Pi
+B. Connecteur carte LoRa
