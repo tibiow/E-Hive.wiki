@@ -11,6 +11,7 @@ L'alimentation se fait par batterie et la communication est sans fil via Wi-fi.
 
 # Connectique
 
+## Carte interface
 ![Carte interface](https://raw.githubusercontent.com/tibiow/E-Hive/wiki/doc/IMG_20190219_142118.jpg?sanitize=true)
 
 1. Capteur luminosité 1
@@ -24,10 +25,18 @@ L'alimentation se fait par batterie et la communication est sans fil via Wi-fi.
 9. Capteur luminosité 3
 10. Capteur luminosité 4\
 A. Nappe Raspberry Pi\
-B. Connecteur vers carte LoRa: de haut en bas SDA, SCL, 3V3
+B. Connecteur vers carte "Rasperry Pi to Arduino": de haut en bas SDA, SCL, 3V3
 
+
+## Carte "Raspberry Pi to Arduino"
 ![Carte LoRa](https://raw.githubusercontent.com/tibiow/E-Hive/wiki/doc/IMG_20190219_141957.jpg?sanitize=true)
 
 1. 3V3
 2. SCL
 3. SDA
+A. Carte LoRa
+
+## Carte Raspberry Pi
+![Carte LoRa](https://raw.githubusercontent.com/tibiow/E-Hive/wiki/doc/IMG_20190219_142021.jpg?sanitize=true)
+
+A. Nappe vers carte interface
