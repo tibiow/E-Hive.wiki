@@ -29,7 +29,7 @@ B. Connecteur vers carte "Rasperry Pi to Arduino": de haut en bas SDA, SCL, 3V3
 
 
 ## Carte "Raspberry Pi to Arduino"
-![Carte LoRa](https://raw.githubusercontent.com/tibiow/E-Hive/wiki/doc/IMG_20190219_141957.jpg?sanitize=true)
+![Carte Raspberry Pi to Arduino](https://raw.githubusercontent.com/tibiow/E-Hive/wiki/doc/IMG_20190219_141957.jpg?sanitize=true)
 
 1. 3V3
 2. SCL
@@ -37,6 +37,20 @@ B. Connecteur vers carte "Rasperry Pi to Arduino": de haut en bas SDA, SCL, 3V3
 A. Carte LoRa
 
 ## Carte Raspberry Pi
-![Carte LoRa](https://raw.githubusercontent.com/tibiow/E-Hive/wiki/doc/IMG_20190219_142021.jpg?sanitize=true)
+![Carte Raspberry Pi](https://raw.githubusercontent.com/tibiow/E-Hive/wiki/doc/IMG_20190219_142021.jpg?sanitize=true)
 
 A. Nappe vers carte interface
+
+## Capteurs
+![Carte LoRa](https://raw.githubusercontent.com/tibiow/E-Hive/wiki/doc/IMG_20190219_144054_1.jpg?sanitize=true)
+
+1. Capteur luminosité 1
+2. Capteur luminosité 2 (pin ADD à la masse)
+3. Capteur température/humidité 1
+4. Capteur poids 1
+5. Capteur poids 2
+6. Capteur poids 3
+7. Capteur poids 4
+8. Capteur température/humidité 2
+9. Capteur luminosité 3
+10. Capteur luminosité 4 (pin ADD à la masse)
